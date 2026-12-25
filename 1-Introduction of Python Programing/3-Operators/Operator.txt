@@ -1,0 +1,9 @@
+Python has 7 types of operators:
+
+1. Arithmetic operators
+2. Assignment operators
+3. Comparison (Relational) operators
+4. Logical operators
+5. Bitwise operators
+6. Identity operators
+7. Membership operators
