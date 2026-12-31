@@ -1,0 +1,3 @@
+Line 1: Learning Python File Handling.
+Line 2: Practicing write mode.
+Line 3: Added using append mode ('a').

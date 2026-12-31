@@ -200,15 +200,42 @@ acc1.credit(23456)
 # ===========================================================================
 
 # del keyword is used to delete object properties or object itself 
-
+'''
 class Student:
     def __init__(self,name):
         self.name = name 
 
-s1 = Student("Tushar")
+#s1 = Student("Tushar")
+
 print(s1.name)
 del s1 
 print(s1)
+
+'''
+
+# ==========================================
+# Private Attributes & Private Methods
+# ==========================================
+# Definition: Private methods (and attributes) in Python are prefixed with double
+# underscores (`__`). They are meant to be used only inside the class itself and
+# cannot be accessed directly from outside the class using `obj.__method()`.
+# (Python performs name mangling internally: `_ClassName__method`.)
+
+class Person:
+    def __init__(self, name):
+        self.__name = name  # Private attribute
+
+    def __hello(self):      # Private method
+        print(f"Hello, {self.__name}! (called from private method)")
+
+    def welcome(self):      # Public method calling the private method
+        self.__hello()
+
+
+p1 = Person("Tushar")
+p1.welcome()       # Works: Hello, Tushar! (called from private method)
+# p1.__hello()     # Raises AttributeError: 'Person' object has no attribute '__hello'
+
 
 
 
@@ -241,6 +268,11 @@ dog = Dog("Bruno", "Labrador")
 dog.eat()   # Inherited from Animal -> Bruno is eating.
 dog.bark()  # Defined in Dog -> Bruno (Labrador) says: Woof!
 
+# Type of Inheritance
+
+# Single Inheritance , Multilevel Inheritance ,Multilevel Inheritance 
+
+#Super method is used to accept the property from the parent
 
 # ==========================================
 # 4. Polymorphism
